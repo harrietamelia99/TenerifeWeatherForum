@@ -1,8 +1,8 @@
 import { ImageResponse } from 'next/og';
 
-// Share image for the Where to Stay page (shown when the link is shared on Facebook, WhatsApp etc.).
+// Share image for the Plan Your Trip page (shown when the link is shared on Facebook, WhatsApp etc.).
 export const runtime = 'edge';
-export const alt = 'Where to Stay in Tenerife - Tenerife Weather Forum';
+export const alt = 'Plan Your Trip to Tenerife - Tenerife Weather Forum';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -26,7 +26,7 @@ export default function Image() {
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ display: 'flex', fontSize: 96, fontWeight: 800, lineHeight: 1.05 }}>
-            Where to Stay in Tenerife
+            Plan Your Trip to Tenerife
           </div>
           <div style={{ display: 'flex', fontSize: 40, marginTop: 28, opacity: 0.85 }}>
             Compare the main areas by weather and what suits you

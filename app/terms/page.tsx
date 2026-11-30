@@ -63,7 +63,7 @@ export default function TermsPage() {
 
         <Section title="Affiliate links">
           <p>
-            Some links on this site — including in the Where to Stay, Getting there and Excursions &amp; Activities sections — are affiliate links provided by <strong style={{ color: "var(--color-deep)" }}>Booking.com</strong>, <strong style={{ color: "var(--color-deep)" }}>Skyscanner</strong>, <strong style={{ color: "var(--color-deep)" }}>Holiday Extras</strong> and <strong style={{ color: "var(--color-deep)" }}>GetYourGuide</strong>. If you click one of these links and make a booking, we may earn a small commission at no extra cost to you.
+            Some links on this site — including on the Plan Your Trip page and in the Excursions &amp; Activities section — are affiliate links provided by <strong style={{ color: "var(--color-deep)" }}>Booking.com</strong>, <strong style={{ color: "var(--color-deep)" }}>Skyscanner</strong>, <strong style={{ color: "var(--color-deep)" }}>Holiday Extras</strong> and <strong style={{ color: "var(--color-deep)" }}>GetYourGuide</strong>. If you click one of these links and make a booking, we may earn a small commission at no extra cost to you.
           </p>
           <p>
             When you click an affiliate link the partner, or the affiliate network it uses (CJ, Impact or Awin), may set tracking cookies on your device so a booking can be matched to this site. See our{" "}

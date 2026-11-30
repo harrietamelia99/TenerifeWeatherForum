@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
-      url: `${BASE_URL}/where-to-stay`,
+      url: `${BASE_URL}/plan-your-trip`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,

@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: "Tenerife Weather Forum",
   },
   alternates: {
-    canonical: "https://www.tenerifeweatherforum.com",
+    canonical: "./",
   },
   verification: {
     google: "suNRlLaC9AiDVZEZYTxQxb3I3oEp4zEhLpaNBA6FBIE",

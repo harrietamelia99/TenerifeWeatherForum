@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { X, CloudSun, Copy, Check, Facebook } from "lucide-react";
 import type { DailyUpdate } from "@/lib/getDailyUpdate";
 import ForecastBody from "@/components/ui/ForecastBody";
+import PlanYourTripBox from "@/components/ui/PlanYourTripBox";
 
 type Status = "idle" | "loading" | "ready" | "error";
 
@@ -205,6 +206,11 @@ export default function ForecastModal() {
                   linkClassName="underline break-all font-semibold"
                   linkStyle={{ color: "#f7ad19" }}
                 />
+              </div>
+
+              {/* Plan Your Trip box */}
+              <div className="mb-5">
+                <PlanYourTripBox variant="dark" onNavigate={() => setOpen(false)} />
               </div>
 
               {/* Hidden textarea for clipboard fallback */}

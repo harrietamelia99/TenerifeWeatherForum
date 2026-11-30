@@ -3,6 +3,7 @@ import Image from "next/image";
 import SubscribeForm from "@/components/ui/SubscribeForm";
 import ScrollEngagement from "@/components/ui/ScrollEngagement";
 import SpinPromoWheel from "@/components/ui/SpinPromoWheel";
+import PlanYourTripSection from "@/components/ui/PlanYourTripSection";
 import {
   ArrowRight,
   Calendar,
@@ -243,6 +244,8 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+
+        <PlanYourTripSection />
 
         {/* ════════════════════════════════════════════════════════════════
             LUCKY SPIN PROMO — premium clean card

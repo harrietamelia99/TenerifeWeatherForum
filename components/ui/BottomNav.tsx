@@ -12,13 +12,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CloudSun, Sparkles, MapPin, Camera } from "lucide-react";
+import { CloudSun, Plane, MapPin, Camera } from "lucide-react";
+import { PLAN_YOUR_TRIP_HREF } from "@/lib/siteRoutes";
 import type { LucideIcon } from "lucide-react";
 
 // ─── Config — swap items here without touching the component ──────────────────
 const NAV_ITEMS: { label: string; href: string; icon: LucideIcon }[] = [
   { label: "Forecast",    href: "/weather",    icon: CloudSun  },
-  { label: "Lucky Spin",  href: "/spin",        icon: Sparkles  },
+  { label: "Travel",      href: PLAN_YOUR_TRIP_HREF, icon: Plane },
   { label: "Excursions",  href: "/excursions",  icon: MapPin    },
   { label: "Webcam",      href: "/webcams",     icon: Camera    },
 ];

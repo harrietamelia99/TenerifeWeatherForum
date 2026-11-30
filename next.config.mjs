@@ -9,6 +9,11 @@ const nextConfig = {
     ],
   },
   // Disable incremental compilation cache to ensure clean builds on Vercel
+  async redirects() {
+    return [
+      { source: '/where-to-stay', destination: '/plan-your-trip', permanent: true },
+    ];
+  },
   experimental: {
     turbotrace: undefined,
   },

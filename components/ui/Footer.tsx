@@ -2,12 +2,12 @@ import Link from "next/link";
 import { Users } from "lucide-react";
 import ExtraSocialLinks from "@/components/ui/ExtraSocialLinks";
 import CookieSettingsLink from "@/components/ui/CookieSettingsLink";
-import { WHERE_TO_STAY_HREF } from "@/lib/siteRoutes";
+import { PLAN_YOUR_TRIP_HREF } from "@/lib/siteRoutes";
 
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/weather", label: "Weather" },
-  { href: WHERE_TO_STAY_HREF, label: "Where to Stay" },
+  { href: PLAN_YOUR_TRIP_HREF, label: "Plan Your Trip" },
   { href: "/climate", label: "Climate Info" },
   { href: "/blog", label: "Blog" },
   { href: "/resources", label: "Resources" },

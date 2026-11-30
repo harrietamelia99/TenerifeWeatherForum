@@ -184,7 +184,12 @@ export default function ResourcesPage() {
             description="Find flights and accommodation to Tenerife South (TFS) and Tenerife North (TFN)."
             gradient="linear-gradient(135deg, #f7ad19, #429ebd)"
           >
-            <ComingSoonPlaceholder message="We're setting up travel partners — recommended booking links coming soon." />
+            <ResourceLink
+              href="/plan-your-trip"
+              label="Plan Your Trip"
+              description="Compare where to stay, then sort flights, airport parking and transfers"
+              isInternal
+            />
           </ResourceSection>
 
           {/* ── WEATHER TOOLS ─────────────────────────────────────────────── */}

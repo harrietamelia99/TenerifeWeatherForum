@@ -9,14 +9,15 @@ import TravelTextLink from "@/components/ui/TravelTextLink";
 import { socialLinks } from "@/lib/socialLinks";
 import { getStayLink, getThingsToDoLink, gettingThereLinks, type StayAreaId } from "@/lib/affiliateLinks";
 
-// Where to Stay travel hub: linked from the menu and footer and included in
+// Plan Your Trip travel hub: linked from the menu and footer and included in
 // the sitemap.
 export const metadata: Metadata = {
-  title: "Where to Stay in Tenerife",
+  alternates: { canonical: '/plan-your-trip' },
+  title: "Plan Your Trip to Tenerife",
   description:
     "Compare the main areas to stay in Tenerife, from sunny Costa Adeje to the green north coast, with the typical weather, what each suits and how to get there.",
   openGraph: {
-    title: "Where to Stay in Tenerife | Tenerife Weather Forum",
+    title: "Plan Your Trip to Tenerife | Tenerife Weather Forum",
     description:
       "Compare the main areas to stay in Tenerife by weather and what suits you, plus flights, airport parking and transfers.",
     type: "website",
@@ -161,7 +162,7 @@ export default function WhereToStayPreviewPage() {
           <Link href="/" className="flex w-fit items-center gap-1.5 text-white/60 text-sm mb-5 hover:text-white transition-colors">
             <ArrowRight size={13} className="rotate-180" /> Home
           </Link>
-          <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">Where to Stay in Tenerife</h1>
+          <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">Plan Your Trip to Tenerife</h1>
           <p className="text-white/70 text-lg max-w-2xl leading-relaxed">
             Tenerife&apos;s weather changes a lot from one coast to another, so where you stay shapes your holiday.
             Here is how the main areas compare.

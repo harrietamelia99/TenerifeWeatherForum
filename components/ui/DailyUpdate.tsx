@@ -1,3 +1,4 @@
+import PlanYourTripBox from "@/components/ui/PlanYourTripBox";
 import type { DailyUpdate } from "@/lib/getDailyUpdate";
 import { AlertTriangle, Facebook } from "lucide-react";
 import ForecastBody from "@/components/ui/ForecastBody";
@@ -110,6 +111,10 @@ export default function DailyUpdate({ update }: Props) {
             linkClassName="underline break-all font-semibold"
             linkStyle={{ color: "#0369a1" }}
           />
+        </div>
+
+        <div className="mt-5">
+          <PlanYourTripBox variant="light" />
         </div>
       </div>
     </div>
