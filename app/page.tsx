@@ -68,7 +68,7 @@ export default function HomePage() {
       <section
         className="relative flex flex-col items-center justify-center text-center text-white overflow-hidden px-6 min-h-[72vh] md:min-h-[92vh]"
         style={{
-          paddingTop: "clamp(100px, 18vw, 200px)",
+          paddingTop: "clamp(144px, 18vw, 200px)",
           paddingBottom: "80px",
         }}
         aria-labelledby="hero-heading"
